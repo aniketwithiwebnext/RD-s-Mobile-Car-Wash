@@ -1,0 +1,6 @@
+{
+  "name": "RD's Mobile Car Wash",
+  "description": "Premium mobile auto detailing and car wash services in Houston, TX. Schedule services, request custom quotes, and interact with our AI detailing assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
